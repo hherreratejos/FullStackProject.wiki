@@ -54,7 +54,7 @@
 | `body`          | string    | not null              |
 | `cleanliness`   | integer   | not null              |
 | `communication` | integer   | not null              |
-| `check-in`      | integer   | not null              |
+| `check_in`      | integer   | not null              |
 | `accuracy`      | integer   | not null              |
 | `location`      | integer   | not null              |
 | `value`         | integer   | not null              |
