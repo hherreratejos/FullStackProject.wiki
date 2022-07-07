@@ -16,8 +16,8 @@
 - `DELETE` `/api/bookings/:id` - removes a booking
 
 ### `Listings`
-- `GET` `/api/listings/:userid` - returns the user's listings
+- `GET` `/api/listings` - returns all listings
 - `GET` `/api/listing/:id` - returns a specific listing
-- `POST` `/api/listing` - creates a listing
-- `DELETE` `/api/listings/:id` - removes a listing
+
+
  
