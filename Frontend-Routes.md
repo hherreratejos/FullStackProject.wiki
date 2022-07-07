@@ -1,1 +1,20 @@
-Frontend Routes
+# Frontend Routes
+- `/`
+  - `Home Page`
+- `/login`
+  - `Session Form`
+- `/signup`
+  - `Session Form`
+- `/listings`
+  - `ListingIndex`
+    - `ListingIndexItem`
+- `/users/:userId`
+  - `ProfileComponent`
+  - `BookingIndex`
+    - `BookingIndexItem`
+- `/listings/new`
+  - `ListingForm`
+- `/listings/:listingId`
+  - `ListingShow`
+- `/listing/:listingId/edit`
+  - `ListingForm`
