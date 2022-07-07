@@ -10,7 +10,7 @@
 - `DELETE` `/api/session` - log out
 
 ### `Bookings`
-- `GET` `/api/bookings/:userid` - returns the user's bookings
+- `GET` `/api/bookings/:userId` - returns the user's bookings
 - `GET` `/api/booking/:id` - returns a specific booking
 - `POST` `/api/booking` - creates a booking
 - `DELETE` `/api/bookings/:id` - removes a booking
