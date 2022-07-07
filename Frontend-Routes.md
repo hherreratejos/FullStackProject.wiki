@@ -18,3 +18,9 @@
   - `ListingShow`
 - `/listing/:listingId/edit`
   - `ListingForm`
+- `/bookings/new`
+  - `BookingForm`
+- `/bookings/:bookingId`
+  - `bookingShow`
+- `/booking/:bookingId/edit`
+  - `BookingForm`
