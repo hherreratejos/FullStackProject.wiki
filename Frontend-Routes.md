@@ -5,22 +5,21 @@
   - `Session Form`
 - `/signup`
   - `Session Form`
-- `/listings`
-  - `ListingIndex`
-    - `ListingIndexItem`
 - `/users/:userId`
   - `ProfileComponent`
   - `BookingIndex`
     - `BookingIndexItem`
-- `/listings/new`
-  - `ListingForm`
+- `/listings`
+  - `ListingIndex`
+    - `ListingIndexItem`
 - `/listings/:listingId`
   - `ListingShow`
-- `/listing/:listingId/edit`
-  - `ListingForm`
 - `/bookings/new`
   - `BookingForm`
 - `/bookings/:bookingId`
   - `bookingShow`
 - `/booking/:bookingId/edit`
   - `BookingForm`
+- `/listings/:listingId/reviews`
+  - `ReviewsIndex`
+    - `ReviewsIndexItem`
