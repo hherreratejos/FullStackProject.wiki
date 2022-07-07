@@ -1,9 +1,9 @@
 ## 1. Hosting on Heroku. (07/08/2022 - 1 day)
 
 ## 2. New account creation, login and guest/demo login. (07/09/2022 - 2 days)
--Users can sign up, sign in, log out.
--Users can use a demo login to try the site.
--Users can't use certain features without logging in.
+- Users can sign up, sign in, log out.
+- Users can use a demo login to try the site.
+- Users can't use certain features without logging in.
 
 ## 3. Listing pages (07/11/2022 - 2 days)
 - Display listing's information, including location, price and reviews.
