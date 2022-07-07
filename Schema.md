@@ -14,3 +14,19 @@
 - index on `email, unique:true`
 - index on `first_name, last_name`
 - index on `session_token, unique: true`
+
+## Listings
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `title`     | string    | not null              |
+| `host_id`   | integer   | not null, indexed     |
+| `adress`    | string    | not null              |
+| `state`     | string    | not null              |
+| `city`      | string    | not null              |
+| `zip_code`  | integer   | not null              |
+| `beds`      | integer   | not null              |
+| `price`     | integer   | not null              |
+
+- indexed on `host_id`
+- `host_id` references `Users`
