@@ -49,3 +49,18 @@
 - `guest_id` references `Users`
 
 ## Reviews
+| column name     | data type | details               |
+|-----------------|-----------|-----------------------|
+| `id`            | integer   | not null, primary key |
+| `body`          | string    | not null              |
+| `cleanliness`   | integer   | not null              |
+| `communication` | integer   | not null              |
+| `check-in`      | integer   | not null              |
+| `accuracy`      | integer   | not null              |
+| `location`      | integer   | not null              |
+| `value`         | integer   | not null              |
+| `created_at`    | datetime  | not null              |
+| `updated_at`    | datetime  | not null              |
+| `listing_id`    | integer   | not null              |
+
+- `listing_id` references `Listings`
