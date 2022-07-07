@@ -39,13 +39,14 @@
 | `start_date` | datetime  | not null              |
 | `end_date`   | datetime  | not null              |
 | `num_people` | integer   | not null              |
-| `guest_id`   | integer   | not null              |
-| `listing_id` | integer   | not null              |
+| `guest_id`   | integer   | not null, indexed              |
+| `listing_id` | integer   | not null, indexed              |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 - `listing_id` references `Listings`
 - `guest_id` references `Users`
+- index on `listing_id, guest_id`
 
 ## Reviews
 | column name     | data type | details               |
@@ -60,6 +61,7 @@
 | `value`         | integer   | not null              |
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
-| `listing_id`    | integer   | not null              |
+| `listing_id`    | integer   | not null, indexed              |
 
 - `listing_id` references `Listings`
+- index on `listing_id`
