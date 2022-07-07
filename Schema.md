@@ -30,3 +30,18 @@
 
 - indexed on `host_id`
 - `host_id` references `Users`
+
+## Bookings
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `start_date` | datetime  | not null              |
+| `end_date`   | datetime  | not null              |
+| `num_people` | integer   | not null              |
+| `guest_id`   | integer   | not null              |
+| `listing_id` | integer   | not null              |
+
+- `listing_id` references `Listings`
+- `guest_id` references `Users`
+
+## Reviews
