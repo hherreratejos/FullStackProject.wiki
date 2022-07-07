@@ -27,6 +27,8 @@
 | `zip_code`  | integer   | not null              |
 | `beds`      | integer   | not null              |
 | `price`     | integer   | not null              |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 - indexed on `host_id`
 - `host_id` references `Users`
@@ -40,6 +42,8 @@
 | `num_people` | integer   | not null              |
 | `guest_id`   | integer   | not null              |
 | `listing_id` | integer   | not null              |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 - `listing_id` references `Listings`
 - `guest_id` references `Users`
