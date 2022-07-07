@@ -51,7 +51,7 @@
         body: 'Nice experience, good host',
         cleanliness: 4,
         communication: 5,
-        check-in: 3,
+        checkIn: 3,
         accuracy: 4,
         location: 4,
         value: 5,
