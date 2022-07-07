@@ -51,7 +51,12 @@
       123: {
         id: 123,
         body: 'Nice experience, good host',
-        rating: 4,
+        cleanliness: 4,
+        communication: 5,
+        check-in: 3,
+        accuracy: 4,
+        location: 4,
+        value: 5,
         guest_id: 31,
         listing_id: 8
       },
@@ -59,7 +64,12 @@
       311: {
         id: 311,
         body: 'Perfect weekend, lovely host',
-        rating: 5,
+        cleanliness: 5,
+        communication: 4,
+        check-in: 3,
+        accuracy: 4,
+        location: 5,
+        value: 4,
         guest_id: 83,
         listing_id: 69
       }
