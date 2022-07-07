@@ -20,8 +20,7 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `title`     | string    | not null              |
-| `host_id`   | integer   | not null, indexed     |
-| `adress`    | string    | not null              |
+| `address`    | string    | not null              |
 | `state`     | string    | not null              |
 | `city`      | string    | not null              |
 | `zip_code`  | integer   | not null              |
