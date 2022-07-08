@@ -23,5 +23,7 @@
 - `/listings/:listingId/reviews`
   - `ReviewsIndex`
     - `ReviewsIndexItem`
-- `/reviews/new`
+- `/listings/:listingId//reviews/new`
+  - `ReviewForm`
+- `reviews/:reviewId/edit`
   - `ReviewForm`
