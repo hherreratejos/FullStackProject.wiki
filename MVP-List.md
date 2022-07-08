@@ -9,7 +9,7 @@
 - Display listing's information, including location, price and reviews.
 - Users can visit the listing page.
 
-## 4. User's Bookings page (07/13/2022 - 2 days)
+## 4. Bookings(07/13/2022 - 2 days)
 - Displays the current user's bookings's information, including date and location.
 - User can edit certain aspects of the booking. 
 
