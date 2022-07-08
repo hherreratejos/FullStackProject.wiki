@@ -18,7 +18,7 @@
 
 ### `Listings`
 - `GET` `/api/listings` - returns all listings
-- `GET` `/api/listing/:id` - returns a specific listing
+- `GET` `/api/listings/:id` - returns a specific listing
 
 ### `Reviews`
 - `GET` `/api/listings/:listingId/reviews` - returns all reviews for a listing
