@@ -11,8 +11,9 @@
 
 ### `Bookings`
 - `GET` `/api/bookings/:userId` - returns the user's bookings
-- `GET` `/api/booking/:id` - returns a specific booking
-- `POST` `/api/booking` - creates a booking
+- `GET` `/api/bookings/:id` - returns a specific booking
+- `POST` `/api/bookings` - creates a booking
+- `PATCH` `/api/bookings/edit` - returns booking form for edit.
 - `DELETE` `/api/bookings/:id` - removes a booking
 
 ### `Listings`
