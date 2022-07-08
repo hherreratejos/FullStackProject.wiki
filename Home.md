@@ -1,4 +1,6 @@
-Welcome to the FullStackProject wiki!
+Welcome to the FullStackProject, a clone of Airbnb, where users can see listings and book them.
+
+## FullStackProject Design Documents
 
 [Project live]
 
