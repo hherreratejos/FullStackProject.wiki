@@ -21,6 +21,8 @@
 | `id`        | integer   | not null, primary key |
 | `title`     | string    | not null              |
 | `address`    | string    | not null              |
+| `lat`      | integer   | not null              |
+| `lng`      | integer   | not null              |
 | `state`     | string    | not null              |
 | `city`      | string    | not null              |
 | `zip_code`  | integer   | not null              |
