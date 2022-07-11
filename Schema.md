@@ -31,8 +31,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-- indexed on `host_id`
-- `host_id` references `Users`
+
 
 ## Bookings
 | column name  | data type | details               |
