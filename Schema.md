@@ -37,9 +37,9 @@
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
-| `start_date` | datetime  | not null              |
-| `end_date`   | datetime  | not null              |
-| `num_people` | integer   | not null              |
+| `startdate` | datetime  | not null              |
+| `enddate`   | datetime  | not null              |
+| `nguests` | integer   | not null              |
 | `guest_id`   | integer   | not null, indexed              |
 | `listing_id` | integer   | not null, indexed              |
 | `created_at`      | datetime  | not null                  |
